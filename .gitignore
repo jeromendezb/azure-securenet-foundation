@@ -5,3 +5,4 @@
 crash.log
 tfplan
 *.log
+Claude outputs/
